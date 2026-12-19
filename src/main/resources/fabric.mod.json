@@ -3,20 +3,23 @@
 	"id": "sushimod",
 	"version": "${version}",
 	"name": "sushiMod",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "This mod adds a lot of sushi and sushi related items to the game!",
 	"authors": [
-		"Me!"
+		"Atilla222"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
 		"sources": "https://github.com/FabricMC/fabric-example-mod"
 	},
-	"license": "CC0-1.0",
+	"license": "MIT",
 	"icon": "assets/sushimod/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
 			"name.modid.SushiMod"
+		],
+		"fabric-datagen": [
+			"name.modid.client.dataGen.SushiModDataGenerator"
 		],
 		"client": [
 			"name.modid.client.SushiModClient"
