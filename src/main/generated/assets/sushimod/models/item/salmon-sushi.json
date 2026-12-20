@@ -1,0 +1,73 @@
+{
+  "format_version": "26.3",
+  "credit": "Made with  by Atilla222",
+  "texture_size": [32, 32],
+  "textures": {
+    "0": "sushimod:item/sushi_rice",
+    "1": "sushimod:item/salmon_sushi_top",
+    "particle": "sushimod:item/sushi_rice"
+  },
+  "elements": [
+    {
+      "from": [3, 0, 7],
+      "to": [12, 3, 11],
+      "rotation": {"angle": 45, "axis": "y", "origin": [7, 0, 7]},
+      "faces": {
+        "north": {"uv": [0, 4, 4.5, 5.5], "texture": "#0"},
+        "east": {"uv": [4.5, 1.5, 6.5, 3], "texture": "#0"},
+        "south": {"uv": [4.5, 0, 9, 1.5], "texture": "#0"},
+        "west": {"uv": [4.5, 3, 6.5, 4.5], "texture": "#0"},
+        "up": {"uv": [0, 0, 4.5, 2], "texture": "#0"},
+        "down": {"uv": [0, 2, 4.5, 4], "texture": "#0"}
+      }
+    },
+    {
+      "from": [3, 2, 6.75],
+      "to": [13.25, 3.5, 11.75],
+      "rotation": {"angle": 45, "axis": "y", "origin": [7, 2, 8]},
+      "faces": {
+        "north": {"uv": [0, 5, 5, 6], "texture": "#1"},
+        "east": {"uv": [5, 1, 7.5, 2], "texture": "#1"},
+        "south": {"uv": [5, 0, 10, 1], "texture": "#1"},
+        "west": {"uv": [5, 2, 7.5, 3], "texture": "#1"},
+        "up": {"uv": [0, 0, 5, 2.5], "texture": "#1"},
+        "down": {"uv": [0, 2.5, 5, 5], "texture": "#1"}
+      }
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [35, 0, 0],
+      "translation": [-0.75, 4.5, 2.5],
+      "scale": [0.6, 0.6, 0.6]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [35, 0, 0],
+      "translation": [-0.75, 4.5, 2.5],
+      "scale": [0.6, 0.6, 0.6]
+    },
+    "firstperson_righthand": {
+      "rotation": [0, 30, 0],
+      "translation": [2, 5.75, 1.5]
+    },
+    "firstperson_lefthand": {
+      "rotation": [0, -30, 0],
+      "translation": [2, 5.75, 1.5]
+    },
+    "ground": {
+      "translation": [0, 4.25, 0]
+    },
+    "gui": {
+      "rotation": [22.5, 0, 0],
+      "translation": [-0.75, 7.25, 0],
+      "scale": [1.5, 1.5, 1.5]
+    },
+    "head": {
+      "translation": [0, 14.5, 0]
+    },
+    "fixed": {
+      "rotation": [-180, 44.25, -180],
+      "translation": [0, 6, 0]
+    }
+  }
+}

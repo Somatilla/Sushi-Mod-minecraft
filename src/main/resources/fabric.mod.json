@@ -19,7 +19,7 @@
 			"name.modid.SushiMod"
 		],
 		"fabric-datagen": [
-			"name.modid.client.dataGen.SushiModDataGenerator"
+			"name.modid.client.sushiModDataGenerator"
 		],
 		"client": [
 			"name.modid.client.SushiModClient"
