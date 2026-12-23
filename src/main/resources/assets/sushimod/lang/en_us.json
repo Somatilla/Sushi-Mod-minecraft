@@ -1,3 +1,5 @@
 {
-  "item.sushimod.salmon-sushi": "Salmon Sushi"
+  "item.sushimod.salmon-sushi": "Salmon Sushi",
+
+  "block.sushimod.test_block": "Test block"
 }

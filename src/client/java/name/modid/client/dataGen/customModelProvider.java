@@ -1,5 +1,6 @@
 package name.modid.client.dataGen;
 
+import name.modid.block.customBlocks;
 import name.modid.items.customItems;
 import net.fabricmc.fabric.api.client.datagen.v1.provider.FabricModelProvider;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
@@ -13,7 +14,7 @@ public class customModelProvider  extends FabricModelProvider {
 
     @Override
     public void generateBlockStateModels(net.minecraft.client.data.models.BlockModelGenerators blockModelGenerators) {
-
+        blockModelGenerators.createTrivialCube(customBlocks.Test_Block);
     }
 
     @Override
